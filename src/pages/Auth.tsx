@@ -515,7 +515,7 @@ export default function Auth() {
       toast({
         variant: "destructive",
         title: "Password Update Failed",
-        description: "Unable to update your password. Please try again or request a new reset link.",
+        description: error?.message || "Unable to update your password. Please try again or request a new reset link.",
       });
     } finally {
       setLoading(false);
